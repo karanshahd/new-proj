@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Dayleaf</string>
+    <string name="tagline">Your daily journal &amp; life ledger</string>
+    <string name="sign_in_headline">A quieter way to notice your days.</string>
+    <string name="sign_in_subtitle">Log mood, sleep, energy, movement, reading, screen time, habits, medicine, and daily spending (₹) privately on your device — with optional encrypted backup.</string>
+    <string name="continue_on_device">Continue on Device</string>
+    <string name="connect_google_drive">Back Up with Google Drive</string>
+
+    <!-- Primary Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_spaces">Spaces</string>
+    <string name="nav_calendar">Archive</string>
+    <string name="nav_money">Money</string>
+    <string name="nav_setup">Routines</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_quick_add">Quick add</string>
+
+    <!-- Journal & Autosave -->
+    <string name="guided_checkin">Guided Check-In</string>
+    <string name="save_entry">Save Page</string>
+    <string name="saved_status">Saved</string>
+    <string name="saving_status">Saving…</string>
+    <string name="unsaved_changes">Editing…</string>
+    <string name="jump_to_today">Today</string>
+    <string name="retry">Retry</string>
+    <string name="undo">Undo</string>
+    <string name="completed_section_summary">Completed</string>
+
+    <!-- Dashboard Views -->
+    <string name="dash_tab_overview">Overview</string>
+    <string name="dash_tab_health">Health</string>
+    <string name="dash_tab_money">Money</string>
+    <string name="dash_tab_trends">Trends</string>
+    <string name="dash_arrange_cards">Arrange cards</string>
+
+    <!-- Quick-Add Actions -->
+    <string name="quick_add_title">Quick Log</string>
+    <string name="quick_add_mood">Mood</string>
+    <string name="quick_add_water">+1 Water</string>
+    <string name="quick_add_expense">Expense</string>
+    <string name="quick_add_note">Quick Note</string>
+    <string name="quick_add_voice">Voice Memo</string>
+    <string name="quick_add_focus">Focus Timer</string>
+
+    <!-- Backup, Restore & Encryption -->
+    <string name="backup_encrypt_title">Export Local Backup</string>
+    <string name="backup_encrypt_hint">Add a passphrase to encrypt your diary, photos, voice memos, health, and finance backup with AES-256.</string>
+    <string name="backup_passphrase_label">Encryption passphrase (optional)</string>
+    <string name="backup_restore_confirm_title">Confirm Backup Restore</string>
+    <string name="backup_restore_safety_note">Dayleaf automatically saves a safety copy of your current data on this device before restoring.</string>
+    <string name="backup_decrypt_title">Unlock Encrypted Backup</string>
+
+    <!-- Privacy & Widgets -->
+    <string name="pin_locked_out_title">Too many wrong attempts</string>
+    <string name="widget_locked_label">Dayleaf Locked</string>
+    <string name="widget_locked_subtitle">Tap to unlock your journal</string>
+    <string name="widget_quick_log_desc">1-tap mood, water, ₹100 spending, and diary shortcut</string>
+    <string name="widget_dashboard_desc">Live Dayleaf dashboard snapshot with streak, mood, sleep, steps, water, and ₹ spent</string>
+
+    <!-- Life Spaces Modules -->
+    <string name="module_time_capsules">Time Capsules</string>
+    <string name="module_people_log">People</string>
+    <string name="module_focus_timer">Focus Timer</string>
+    <string name="module_trip_mode">Trips</string>
+    <string name="module_renewals">Renewals</string>
+    <string name="module_lists">Lists</string>
+    <string name="module_routines">Routines</string>
+</resources>

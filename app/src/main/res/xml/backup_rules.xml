@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="database" path="dayleaf.db" />
+    <include domain="database" path="dayleaf.db-wal" />
+    <include domain="database" path="dayleaf.db-shm" />
+    <include domain="file" path="memories/" />
+    <include domain="file" path="voice_memos/" />
+    <include domain="file" path="wallpapers/" />
+</full-backup-content>

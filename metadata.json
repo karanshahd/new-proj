@@ -1,0 +1,6 @@
+{
+  "name": "Dayleaf",
+  "description": "A journal-style personal life tracker with daily prompts for mood, sleep, energy, movement, reading, screen time, habits, savings, medicine, hydration, and reflection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
